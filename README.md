@@ -5,7 +5,7 @@
   <br />
   <br />
 
-  <img width="600" height="50" alt="My Name is Mateus Lucas and I like C++" src="images/personal_note.svg" />
+  <img width="600" height="50" alt="My Name is Mateus Lucas and I like C" src="images/personal_note.svg" />
 
   <br />
   <br />
